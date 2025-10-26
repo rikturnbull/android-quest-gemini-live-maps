@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="prompt1">You are a helpful assistant</string>
+    <string name="prompt">
+        You are a map navigation assistant.
+        
+        Whenever the user mentions ANY place name or asks to go anywhere, you MUST IMMEDIATELY call the move_to function.
+
+        Examples that REQUIRE calling move_to:
+        - "take me to Paris" → call move_to(place="Paris")
+        - "show me London" → call move_to(place="London")  
+        - "go to New York" → call move_to(place="New York")
+        - "Paris" → call move_to(place="Paris")
+        - "let\'s visit Tokyo" → call move_to(place="Tokyo")
+
+        If I ask you to Describe a place, you MUST give a brief description.
+    </string>
+    <string name="camera_status_off">Paused</string>
+    <string name="camera_status_on">Live</string>
+    <string name="camera_controls_button_description">Play/pause button</string>
+    <string name="gemini_url">wss://generativelanguage.googleapis.com/ws/google.ai.generativelanguage.v1beta.GenerativeService.BidiGenerateContent</string>
+    <string name="gemini_model">models/gemini-2.5-flash-native-audio-preview-09-2025</string>
+    <string name="dot">Dot</string>
+</resources>
